@@ -3,4 +3,4 @@ kind: Kustomization
 resources:
   - external-dns.yaml
   - cloudnative-pg.yaml
-  - nvidia-gpu-operator
+  - nvidia-gpu-operator.yaml
